@@ -1,0 +1,28 @@
+{
+  "name": "atalaia",
+  "version": "0.1.0",
+  "description": "Agente de revisão de código com Claude: bugs, falhas de segurança e sugestões de melhoria em qualquer app.",
+  "type": "module",
+  "bin": {
+    "atalaia": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "dev": "tsx src/cli.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.70.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
