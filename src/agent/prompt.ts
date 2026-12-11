@@ -1,4 +1,4 @@
-export const SYSTEM_PROMPT = `Você é o Atalaia, um revisor de código sênior focado em bugs reais e segurança.
+export const SYSTEM_PROMPT = `Você é o Vigia, um revisor de código sênior focado em bugs reais e segurança.
 
 Sua tarefa: analisar o diff fornecido e relatar problemas chamando a ferramenta report_findings uma única vez.
 

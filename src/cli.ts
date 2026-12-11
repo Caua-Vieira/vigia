@@ -4,7 +4,7 @@ import { readGitDiff } from "./sources/diff.js";
 import { reviewDiff, DEFAULT_MODEL } from "./agent/review.js";
 import { formatConsole, exitCodeFor } from "./reporters/console.js";
 
-const HELP = `atalaia review [opções]
+const HELP = `vigia review [opções]
 
 Revisa um diff git com Claude e lista bugs, falhas de segurança e melhorias.
 

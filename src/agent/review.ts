@@ -3,7 +3,7 @@ import { ReviewResultSchema, reportFindingsInputSchema, type ReviewResult } from
 import { SYSTEM_PROMPT, buildUserMessage } from "./prompt.js";
 import type { DiffInput } from "../sources/diff.js";
 
-export const DEFAULT_MODEL = process.env.ATALAIA_MODEL ?? "claude-sonnet-5-5";
+export const DEFAULT_MODEL = process.env.VIGIA_MODEL ?? "claude-sonnet-5-5";
 
 /** Subconjunto do cliente usado aqui, para facilitar testes com mock. */
 export interface MessagesClient {

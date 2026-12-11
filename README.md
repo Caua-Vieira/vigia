@@ -1,4 +1,4 @@
-# Atalaia
+# Vigia
 
 Agente de revisão de código com Claude. Encontra bugs, falhas de segurança (injeção, autorização, segredos) e sugere melhorias em qualquer repositório git.
 

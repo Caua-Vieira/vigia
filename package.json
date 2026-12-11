@@ -1,10 +1,10 @@
 {
-  "name": "atalaia",
+  "name": "vigia",
   "version": "0.1.0",
   "description": "Agente de revisão de código com Claude: bugs, falhas de segurança e sugestões de melhoria em qualquer app.",
   "type": "module",
   "bin": {
-    "atalaia": "./dist/cli.js"
+    "vigia": "./dist/cli.js"
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
